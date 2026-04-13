@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Classe Board — Partagez. Collaborez. Créez.</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a class="nav-logo" href="#">
+    <div class="logo-mark">
+      <svg class="logo-svg" viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <!-- C -->
+        <path d="M18 6.5C15.8 4.8 12.6 4.5 10 6.2C7 8.2 6 11.8 7.2 15C8.2 17.5 10.8 19.2 13.5 19.2C15.2 19.2 16.8 18.5 18 17.3" stroke="#0D0D0D" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+        <!-- B -->
+        <line x1="13" y1="5" x2="13" y2="21" stroke="#0D0D0D" stroke-width="1.5" stroke-linecap="round"/>
+        <path d="M13 5H17C18.8 5 20 6.2 20 7.8C20 9.4 18.8 10.6 17 10.6H13" stroke="#0D0D0D" stroke-width="1.4" stroke-linecap="round" fill="none"/>
+        <path d="M13 10.6H17.5C19.5 10.6 21 12 21 13.8C21 15.6 19.5 17 17.5 17H13" stroke="#0D0D0D" stroke-width="1.4" stroke-linecap="round" fill="none"/>
+      </svg>
+    </div>
+    <span class="logo-name">Classe Board</span>
+  </a>
+
+  <ul class="nav-links">
+    <li><a href="#features">Fonctionnalités</a></li>
+    <li><a href="#how">Comment ça marche</a></li>
+    <li><a href="#templates">Modèles</a></li>
+    <li><a href="#">Tarifs</a></li>
+  </ul>
+
+  <div class="nav-cta">
+    <a class="btn-ghost" href="#">Se connecter</a>
+    <a class="btn-primary" href="#">Commencer</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+    <div class="hero-badge">
+      <span></span>
+      Nouveau — Classe Board 2.0
+    </div>
+    <h1>Un espace pour<br/><em>penser ensemble</em></h1>
+    <p>Créez des tableaux collaboratifs élégants pour vos classes, projets et équipes. Partagez du contenu, échangez des idées, construisez en commun.</p>
+    <div class="hero-actions">
+      <a class="btn-hero" href="#">Créer un tableau</a>
+      <a class="btn-hero-outline" href="#">Voir un exemple</a>
+    </div>
+  </div>
+
+  <div class="hero-visual">
+    <div class="board-mockup">
+      <div class="board-topbar">
+        <div class="board-dots">
+          <span></span><span></span><span></span>
+        </div>
+        <div class="board-title-bar">Classe Board — Projet Littérature</div>
+        <div class="board-actions-bar">
+          <span></span><span></span>
+        </div>
+      </div>
+      <div class="board-grid">
+        <div class="board-card">
+          <div class="card-color-strip" style="background:#C8A96E;"></div>
+          <div class="card-title">Victor Hugo</div>
+          <div class="card-body">Les Misérables — analyse des personnages principaux et thèmes sociaux.</div>
+          <span class="card-tag">Littérature</span>
+        </div>
+        <div class="board-card">
+          <div class="card-color-strip" style="background:#A9C4C8;"></div>
+          <div class="card-title">Chapitre II — Notes</div>
+          <div class="card-body">Symbolisme du chandelier. La lumière comme métaphore de la rédemption.</div>
+          <span class="card-tag">Analyse</span>
+        </div>
+        <div class="board-card">
+          <div class="card-color-strip" style="background:#C8B4A9;"></div>
+          <div class="card-title">Ressources vidéo</div>
+          <div class="card-body">3 documentaires ajoutés par Mme. Martin sur le contexte historique.</div>
+          <span class="card-tag">Ressources</span>
+        </div>
+        <div class="board-card">
+          <div class="card-color-strip" style="background:#B4C8A9;"></div>
+          <div class="card-title">Devoir rendu</div>
+          <div class="card-body">12 / 18 élèves ont soumis leur analyse. Deadline : vendredi.</div>
+          <span class="card-tag">Travaux</span>
+        </div>
+        <div class="board-card">
+          <div class="card-color-strip" style="background:#C8A9BC;"></div>
+          <div class="card-title">Discussion ouverte</div>
+          <div class="card-body">Débat sur la justice sociale dans le XIXe siècle. Partagez vos idées.</div>
+          <span class="card-tag">Discussion</span>
+        </div>
+        <div class="board-card" style="display:flex;align-items:center;justify-content:center;border:0.5px dashed #ACACAC;background:transparent;cursor:pointer;min-height:90px;">
+          <span style="font-size:22px;color:#ACACAC;line-height:1;">+</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOCIAL PROOF -->
+<div class="social-proof">
+  <span class="sp-label">Utilisé dans plus de 200 établissements</span>
+  <div class="sp-logos">
+    <span class="sp-logo">Académie · Paris</span>
+    <span class="sp-logo">École Supérieure</span>
+    <span class="sp-logo">Institut National</span>
+    <span class="sp-logo">Lycée Victor Hugo</span>
+    <span class="sp-logo">Université Centrale</span>
+  </div>
+</div>
+
+<!-- FEATURES -->
+<section class="section" id="features">
+  <p class="section-eyebrow">Fonctionnalités</p>
+  <h2 class="section-h2">Tout ce dont vous avez besoin pour collaborer</h2>
+  <p class="section-sub">Des outils pensés pour les enseignants, les équipes et les créateurs qui veulent aller plus loin.</p>
+
+  <div class="features-grid">
+    <div class="feature-cell">
+      <div class="feature-icon">📌</div>
+      <h3 class="feature-h3">Tableaux illimités</h3>
+      <p class="feature-p">Créez autant de tableaux que vous voulez — par classe, par projet, par sujet. Organisez votre monde pédagogique librement.</p>
+    </div>
+    <div class="feature-cell">
+      <div class="feature-icon">🤝</div>
+      <h3 class="feature-h3">Collaboration en direct</h3>
+      <p class="feature-p">Invitez élèves et collègues à contribuer en temps réel. Chaque modification est visible instantanément par tous les participants.</p>
+    </div>
+    <div class="feature-cell">
+      <div class="feature-icon">🗂️</div>
+      <h3 class="feature-h3">Multiples formats</h3>
+      <p class="feature-p">Texte, images, vidéos, liens, fichiers PDF — publiez n'importe quel format sur votre tableau sans friction.</p>
+    </div>
+    <div class="feature-cell">
+      <div class="feature-icon">🔐</div>
+      <h3 class="feature-h3">Contrôle total</h3>
+      <p class="feature-p">Gérez les droits d'accès : tableau public, privé ou accessible uniquement aux membres invités. Vous décidez.</p>
+    </div>
+    <div class="feature-cell">
+      <div class="feature-icon">🎨</div>
+      <h3 class="feature-h3">Design raffiné</h3>
+      <p class="feature-p">Des mises en page élégantes qui valorisent vos contenus. Choisissez parmi des thèmes visuels soigneusement conçus.</p>
+    </div>
+    <div class="feature-cell">
+      <div class="feature-icon">📊</div>
+      <h3 class="feature-h3">Suivi et analytiques</h3>
+      <p class="feature-p">Observez les contributions, identifiez les élèves actifs et mesurez l'engagement sur chaque tableau.</p>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="section" id="how" style="background: var(--cream);">
+  <p class="section-eyebrow">Comment ça marche</p>
+  <h2 class="section-h2">Simple à prendre en main, puissant à l'usage</h2>
+
+  <div class="steps-grid">
+    <div class="step">
+      <div class="step-num">01</div>
+      <h3>Créez votre tableau</h3>
+      <p>Choisissez un modèle ou partez d'une page blanche. Donnez un titre, une couleur, une intention.</p>
+    </div>
+    <div class="step">
+      <div class="step-num">02</div>
+      <h3>Invitez votre classe</h3>
+      <p>Partagez un lien ou un code d'accès. Vos élèves rejoignent en un clic, sans inscription requise.</p>
+    </div>
+    <div class="step">
+      <div class="step-num">03</div>
+      <h3>Publiez du contenu</h3>
+      <p>Textes, images, vidéos, documents. Ajoutez des cartes, commentez, organisez votre espace.</p>
+    </div>
+    <div class="step">
+      <div class="step-num">04</div>
+      <h3>Collaborez ensemble</h3>
+      <p>Tout le monde voit les mises à jour en direct. Discutez, réagissez, construisez collectivement.</p>
+    </div>
+  </div>
+</section>
+
+<!-- TEMPLATES -->
+<section class="section" id="templates">
+  <p class="section-eyebrow">Modèles</p>
+  <h2 class="section-h2">Commencez avec les bons outils</h2>
+  <p class="section-sub">Des modèles prêts à l'emploi pour toutes vos utilisations pédagogiques et professionnelles.</p>
+
+  <div class="templates-scroll">
+    <div class="template-card">
+      <div class="template-preview" style="background:#F7F0E6;">🖋️</div>
+      <div class="template-info">
+        <div class="template-name">Tableau de classe</div>
+        <div class="template-desc">Organisez vos cours et ressources</div>
+      </div>
+    </div>
+    <div class="template-card">
+      <div class="template-preview" style="background:#E8F0F7;">🧩</div>
+      <div class="template-info">
+        <div class="template-name">Projet collectif</div>
+        <div class="template-desc">Travail en groupe structuré</div>
+      </div>
+    </div>
+    <div class="template-card">
+      <div class="template-preview" style="background:#F0F7E8;">📚</div>
+      <div class="template-info">
+        <div class="template-name">Bibliothèque</div>
+        <div class="template-desc">Ressources pédagogiques partagées</div>
+      </div>
+    </div>
+    <div class="template-card">
+      <div class="template-preview" style="background:#F7E8F0;">💬</div>
+      <div class="template-info">
+        <div class="template-name">Débat & Discussion</div>
+        <div class="template-desc">Mur de commentaires interactif</div>
+      </div>
+    </div>
+    <div class="template-card">
+      <div class="template-preview" style="background:#F7F4E8;">📋</div>
+      <div class="template-info">
+        <div class="template-name">Bilan de séquence</div>
+        <div class="template-desc">Rétrospective et évaluation</div>
+      </div>
+    </div>
+    <div class="template-card">
+      <div class="template-preview" style="background:#EEE8F7;">🗺️</div>
+      <div class="template-info">
+        <div class="template-name">Carte mentale</div>
+        <div class="template-desc">Visualisez vos idées ensemble</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-strip">
+  <h2>Prêt à créer votre premier <em>tableau</em> ?</h2>
+  <a class="btn-light" href="#">Créer gratuitement →</a>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <div class="nav-logo">
+        <div class="logo-mark" style="border-color:rgba(255,255,255,0.15);">
+          <svg class="logo-svg" viewBox="0 0 26 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M18 6.5C15.8 4.8 12.6 4.5 10 6.2C7 8.2 6 11.8 7.2 15C8.2 17.5 10.8 19.2 13.5 19.2C15.2 19.2 16.8 18.5 18 17.3" stroke="rgba(255,255,255,0.7)" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+            <line x1="13" y1="5" x2="13" y2="21" stroke="rgba(255,255,255,0.7)" stroke-width="1.5" stroke-linecap="round"/>
+            <path d="M13 5H17C18.8 5 20 6.2 20 7.8C20 9.4 18.8 10.6 17 10.6H13" stroke="rgba(255,255,255,0.7)" stroke-width="1.4" stroke-linecap="round" fill="none"/>
+            <path d="M13 10.6H17.5C19.5 10.6 21 12 21 13.8C21 15.6 19.5 17 17.5 17H13" stroke="rgba(255,255,255,0.7)" stroke-width="1.4" stroke-linecap="round" fill="none"/>
+          </svg>
+        </div>
+        <span class="logo-name">Classe Board</span>
+      </div>
+      <p>Un espace collaboratif élégant pour enseignants, élèves et équipes créatives.</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Produit</h4>
+      <ul>
+        <li><a href="#">Fonctionnalités</a></li>
+        <li><a href="#">Modèles</a></li>
+        <li><a href="#">Tarifs</a></li>
+        <li><a href="#">Nouveautés</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Ressources</h4>
+      <ul>
+        <li><a href="#">Documentation</a></li>
+        <li><a href="#">Tutoriels</a></li>
+        <li><a href="#">Blog pédagogique</a></li>
+        <li><a href="#">Support</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Entreprise</h4>
+      <ul>
+        <li><a href="#">À propos</a></li>
+        <li><a href="#">Confidentialité</a></li>
+        <li><a href="#">CGU</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 Classe Board. Tous droits réservés. Édité par <a href="#">LK</a>.</p>
+    <div class="footer-lang">
+      <svg width="13" height="13" viewBox="0 0 13 13" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="6.5" cy="6.5" r="5.5" stroke="rgba(255,255,255,0.3)" stroke-width="0.8"/>
+        <ellipse cx="6.5" cy="6.5" rx="2.3" ry="5.5" stroke="rgba(255,255,255,0.3)" stroke-width="0.8"/>
+        <line x1="1" y1="6.5" x2="12" y2="6.5" stroke="rgba(255,255,255,0.3)" stroke-width="0.8"/>
+      </svg>
+      Français
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
